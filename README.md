@@ -5,9 +5,9 @@ My custom neovim config created using nvf and nix
 
 - **Theme**: Rosé Pine Moon - Beautiful, warm theme
 - **Plugin Suite**: Primarily uses `mini.nvim` for comprehensive functionality
-- **AI Integration**: GitHub Copilot for intelligent code completion
+- **AI Integration**: Avante.nvim with local Ollama chat and suggestions
 - **Modern UI**: Enhanced with better notifications, status line, and buffer management
-- **Fuzzy Finding**: Telescope for powerful searching capabilities
+- **Fuzzy Finding**: Snacks, Telescope, and Mini.pick
 
 ## Quick Start
 
@@ -37,7 +37,6 @@ nix-shell
 
 ### Mini.nvim Integration
 This configuration makes extensive use of the `mini.nvim` plugin suite, providing:
-- Smart completion with `mini.completion`
 - File explorer with `mini.files`
 - Text objects with `mini.ai`
 - Fuzzy finding with `mini.pick`
@@ -79,7 +78,7 @@ Comprehensive LSP support for multiple languages:
 - `<leader>q` - Quit
 
 #### Git Controls
-- `<leader>gs` - Toggle git signs / Git status
+- `<leader>gs` - Toggle Git signs (normal mode) or stage the hunk (visual mode)
 - `<leader>gb` - Git blame current line
 - `<leader>gd` - Git diff current file
 - `<leader>gr` - Reset git hunk
@@ -117,7 +116,7 @@ config/
 ├── plugins.nix    # Mini.nvim and other plugins
 ├── lsp.nix        # Language Server Protocol configuration
 ├── git.nix        # Git integration with mini.git and gitsigns
-├── ai.nix         # AI/Copilot configuration
+├── ai.nix         # Avante and completion configuration
 └── keybinds.nix   # Custom keybindings
 ```
 

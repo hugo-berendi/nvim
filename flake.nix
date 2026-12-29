@@ -34,10 +34,11 @@
         devShells.default = pkgs.mkShell {
           buildInputs = with pkgs; [
             # Language servers and tools for development
+            neovimConfig.neovim
             lua-language-server
             stylua
             nixd
-            nixfmt-rfc-style
+            nixfmt
             
             # AI tools
             ollama  # Required for Avante.nvim AI chat
